@@ -1,0 +1,56 @@
+// 重置样式
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+@font-face {
+    font-family: 'echo';
+    src: url('/src/styles/font/13.woff2') format('woff2'),
+}
+
+html {
+    height: 100%;
+    font-size: 14px;
+}
+
+body {
+    height: 100%;
+    color: #333;
+    font-family: 'echo', 'Nimbus Roman No9 L', 'PingFang SC', 'Hiragino Sans GB', 'Noto Serif SC', 'Microsoft Yahei', 'WenQuanYi Micro Hei', 'ST Heiti', sans-serif
+}
+
+a {
+    text-decoration: none;
+    outline: none;
+}
+
+i {
+    font-style: normal;
+}
+
+input[type='text'],
+input[type='search'],
+input[type='password'],
+input[type='checkbox'] {
+    padding: 0;
+    outline: none;
+    border: none;
+    -webkit-appearance: none;
+
+    &::placeholder {
+        color: #ccc;
+    }
+}
+
+img {
+    max-width: 100%;
+    max-height: 100%;
+    vertical-align: middle;
+    // background: #ebebeb url('@/assets/images/200.png') no-repeat center / contain;
+}
+
+ul {
+    list-style: none;
+}
